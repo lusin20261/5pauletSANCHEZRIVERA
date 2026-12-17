@@ -20,5 +20,23 @@ if opcion == "1":
     num2 = int("num2")
     print("el resultado de la suma es:", num1+num2)
      
-          
+elif opcion == "2":
+    num1 = input("ingresa el primer numero :)")
+    num1 = int(num1)
+    num2 = input("pon el segundo numero")
+    num2 = int(num2)
+
+elif opciones == "3":
+    print("graciassss por usar la calculadora")
+    break
+
     
+
+else:
+    print("mal.hazlo de nuevo")
+
+
+    print("===========================")
+    print("HASTA PRONTO")
+    print("===========================")
+
