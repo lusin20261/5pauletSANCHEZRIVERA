@@ -30,8 +30,6 @@ elif opciones == "3":
     print("graciassss por usar la calculadora")
     break
 
-    
-
 else:
     print("mal.hazlo de nuevo")
 
